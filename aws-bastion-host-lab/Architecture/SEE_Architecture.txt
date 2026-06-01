@@ -1,0 +1,9 @@
+Internet
+    |
+    |
+Public EC2 (Bastion)
+10.0.1.141
+    |
+    |
+Private EC2
+10.0.2.218
